@@ -1,0 +1,13 @@
+{
+  "name": "hvac-speed-to-lead-demo",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "HVAC Speed-to-Lead: a portfolio prototype of fast, urgency-aware lead follow-up. Fictional data, simulated texts.",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "check": "node --check js/data.js && node --check js/app.js && node --check scripts/serve.js && node --check scripts/sync-to-portfolio.js && node --check scripts/screenshots.mjs",
+    "sync:portfolio": "node scripts/sync-to-portfolio.js",
+    "screenshots": "node scripts/screenshots.mjs docs/screenshots"
+  }
+}
