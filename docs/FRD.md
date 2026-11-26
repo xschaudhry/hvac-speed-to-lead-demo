@@ -176,7 +176,7 @@ One page, top to bottom: header, intro, inquiry board, workspace (launcher, thre
 |---|---|
 | FR-X1 | "How the workflow works": capture, sort by urgency, reply within a minute (urgent creates a staff call task right away), respect quiet hours, adapt to the reply, follow up then close. |
 | FR-X2 | "What a real business would need to connect": lead sources by webhook; an SMS provider with a registered number (A2P 10DLC in the US), opt-in records, STOP handling and quiet hours; real availability from field service software or a dispatch calendar; a CRM; on-call routing; owner-approved wording, service area, quiet hours and who confirms pricing; approved reply rules (scripted, not AI). |
-| FR-X3 | "What this demo does not do": no texts or calls, no network requests, no real calendar, client or results, and no prices quoted. |
+| FR-X3 | "What this demo does not do": no texts or calls, no requests carrying inquiry data, no real calendar, client or results, and no prices quoted. Google Fonts is the only external request. |
 | FR-X4 | Footer names the author, states that the company, customers, addresses and phone numbers are fictional, and that every text is simulated. |
 
 ---

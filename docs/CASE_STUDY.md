@@ -6,7 +6,7 @@
 
 ## Quick facts
 
-- **Role:** I designed the workflow, wrote the requirements and built the front end, with AI coding assistance
+- **Role:** I set the requirements and workflow, and used Claude Code to help build and check the front end
 - **Context:** Independent portfolio project, the follow-on to my [Lead Desk](https://github.com/xschaudhry/lead-desk-crm-demo) demo. The two are separate demos; they don't share data.
 - **Stack:** Plain HTML, CSS and JavaScript; no framework, no build step, no runtime dependencies
 - **Outcome:** A working, responsive prototype that sorts a new inquiry by urgency, replies in under a minute of simulated time, adapts to the lead's reply, respects quiet hours and logs every step
@@ -31,7 +31,9 @@ The whole thing runs in one browser tab with fictional data.
 
 ## The problem
 
-For the demo, I pictured a small HVAC office whose inquiries arrive at all hours from a website form. I focused on four everyday problems:
+I built the demo around a small HVAC office whose website inquiries arrive while the team is busy or off-hours. A no-heat request, a routine tune-up and a pricing question need different next steps, but all of them need to stay visible to the team.
+
+That gave me four things to work through:
 
 - **The first reply is slow.** Whoever answers first often gets the job, and a busy office can't reply to every inquiry within a minute.
 - **Urgency isn't obvious.** A family with no heat and someone booking next week's tune-up look the same in an inbox.
@@ -59,7 +61,7 @@ I built a first version, then wrote a [functional requirements document](FRD.md)
 | AI for free-form replies? | Not in this version | Replies use scripted keyword rules only. |
 | Hand booked leads to Lead Desk? | Not yet | The demos stay separate and sit side by side in the portfolio. |
 
-After the changes I updated the FRD and checked it against the code with a script: 55 quoted UI strings and timing rules were found in the code, and none of the removed items remained (the old fee, the delayed dispatcher step, forms, storage or network calls).
+After the changes I updated the FRD and checked the key interface wording and timing rules against the code. All 55 checks matched, and none of the removed items remained (the old fee, the delayed dispatcher step, forms, storage or network calls).
 
 ### Key decisions
 
@@ -130,7 +132,7 @@ I haven't tested this with customers or staff, so I don't have business results 
 | What | Result |
 |---|---|
 | Requirements | 52 numbered functional and non-functional requirements plus 8 constraints in the FRD; all 12 acceptance checks passed in the browser |
-| FRD vs code | 55 quoted strings and timing rules checked by script, all found |
+| FRD vs code | 55 wording and timing checks matched the implementation |
 | Dependencies | None at runtime; no build step |
 | Page weight | About 67 KB uncompressed, 19 KB gzipped, excluding fonts |
 | Privacy | No network requests beyond the page's own files and Google Fonts; no forms, no stored data |

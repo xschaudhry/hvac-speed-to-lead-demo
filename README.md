@@ -2,7 +2,7 @@
 
 An interactive prototype of how an HVAC company could answer a new service or estimate inquiry within a minute, sort it by urgency, and guide it toward a booked visit.
 
-**Everything is simulated.** Copperline Heating & Air, its customers, addresses and phone numbers (555-010 range) are fictional. The demo sends no texts, places no calls, makes no network requests, and is not connected to any SMS provider, CRM or calendar. It does not represent a real client or real results.
+**Everything is simulated.** Copperline Heating & Air, its customers, addresses and phone numbers (555-010 range) are fictional. The demo sends no texts, places no calls, and does not send inquiry data anywhere. It loads Google Fonts and is not connected to any SMS provider, CRM or calendar. It does not represent a real client or real results.
 
 ## What you can do
 
