@@ -47,4 +47,6 @@ npm run sync:portfolio
 - `docs/CASE_STUDY.md`: case study, with screenshots in `docs/screenshots/`
 - `scripts/screenshots.mjs`: recaptures the screenshots with headless Edge (`npm start` first, then `npm run screenshots`)
 
-Not deployed.
+## Live demo
+
+https://hvac-speed-to-lead-demo.vercel.app (static deploy on Vercel, using the same `vercel.json` headers)

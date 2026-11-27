@@ -166,6 +166,6 @@ I haven't tested this with customers or staff, so I don't have business results 
 
 ---
 
-**Links:** Live demo (not deployed) · Source: this folder · [Functional requirements](FRD.md)
+**Links:** [Live demo](https://hvac-speed-to-lead-demo.vercel.app) · [Source](https://github.com/xschaudhry/hvac-speed-to-lead-demo) · [Functional requirements](FRD.md)
 
 *Fictional, simulated demo. All names, phone numbers, addresses and the business shown are invented. Screenshots are from the demo's sample data and were captured with `scripts/screenshots.mjs`.*
